@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator Gaming 🎮</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="calculator-card">
+            <div class="header">
+                <h1> Kalkulator</h1>
+                <div class="sparkle">✨</div>
+            </div>
+            
+            <div class="input-section">
+                <div class="input-group">
+                    <label for="number1">🎯 Angka Pertama</label>
+                    <input type="number" id="number1" placeholder="Masukkan angka..." step="any">
+                </div>
+                
+                <div class="input-group">
+                    <label for="number2">🎯 Angka Kedua</label>
+                    <input type="number" id="number2" placeholder="Masukkan angka..." step="any">
+                </div>
+                
+                <div class="input-group">
+                    <label for="operation">⚡ Operasi</label>
+                    <select id="operation">
+                        <option value="add">➕ Tambah</option>
+                        <option value="subtract">➖ Kurang</option>
+                        <option value="multiply">✖️ Kali</option>
+                        <option value="divide">➗ Bagi</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="result-section">
+                <div class="result-card">
+                    <div class="result-label">🏆 HASIL</div>
+                    <div class="result-value" id="result">0</div>
+                </div>
+            </div>
+            
+            <div class="reset-section">
+                <button id="resetBtn" class="reset-btn">
+                    <span class="btn-icon">🔄</span>
+                    <span class="btn-text">Reset Semua!</span>
+                </button>
+            </div>
+            
+            <div class="decoration">
+                <div class="star">⭐</div>
+                <div class="star">⭐</div>
+                <div class="star">⭐</div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
